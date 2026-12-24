@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sereylana — Personal Governance &amp; Executive Leadership</title>
+  <meta name="description" content="Personal governance, curated roundtables, and Arabian offsites for founders, principals, and senior decision-makers. Clarity before execution." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --alabaster: #eeede9;
+      --warm-sand: #e3ddd3;
+      --soft-linen: #dfddd7;
+      --muted-sage: #7a8977;
+      --warm-clay: #a67f6b;
+      --charcoal: #1b1b1b;
+      --espresso: #24201c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--alabaster);
+      color: var(--charcoal);
+      font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 24px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 72px 0 56px;
+    }
+
+    /* Wordmark Header */
+    header {
+      margin-bottom: 64px;
+    }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      color: var(--charcoal);
+      text-decoration: none;
+      letter-spacing: -0.025em;
+    }
+
+    .wordmark-serey {
+      font-family: 'Times New Roman', Times, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 31pt;
+      line-height: 1;
+    }
+
+    .wordmark-space {
+      font-size: 8pt;
+      white-space: pre;
+    }
+
+    .wordmark-lana {
+      font-family: 'Nunito Sans', sans-serif;
+      font-weight: 700;
+      font-size: 28.5pt;
+      line-height: 1;
+    }
+
+    /* Hero Section */
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted-sage);
+      margin-bottom: 14px;
+    }
+
+    .divider {
+      width: 56px;
+      height: 1.5px;
+      background-color: var(--warm-clay);
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.2rem, 5vw, 3.1rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--charcoal);
+      margin-bottom: 24px;
+    }
+
+    .lead {
+      font-size: 17px;
+      font-weight: 300;
+      color: var(--espresso);
+      max-width: 610px;
+      margin-bottom: 48px;
+    }
+
+    /* Three Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      background-color: var(--warm-sand);
+      padding: 32px;
+      margin-bottom: 56px;
+    }
+
+    .pillar-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--warm-clay);
+      margin-bottom: 8px;
+    }
+
+    .pillar h2 {
+      font-family: 'Times New Roman', Times, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 21px;
+      color: var(--charcoal);
+      margin-bottom: 8px;
+    }
+
+    .pillar p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--espresso);
+      line-height: 1.6;
+    }
+
+    /* Journal / Essays Gatehouse */
+    .journal-box {
+      border-top: 1px solid var(--soft-linen);
+      border-bottom: 1px solid var(--soft-linen);
+      padding: 36px 0;
+      margin-bottom: 48px;
+    }
+
+    .journal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .journal-title {
+      font-family: 'Times New Roman', Times, serif;
+      font-style: italic;
+      font-size: 24px;
+      font-weight: 400;
+    }
+
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted-sage);
+      border: 1px solid var(--muted-sage);
+      padding: 4px 10px;
+    }
+
+    .journal-desc {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--espresso);
+      max-width: 580px;
+    }
+
+    /* Inquiry Action */
+    .inquiry {
+      margin-bottom: 72px;
+    }
+
+    .inquiry p {
+      font-size: 15px;
+      font-weight: 400;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--charcoal);
+      color: var(--alabaster);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 14px 26px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--warm-clay);
+    }
+
+    /* Footer */
+    footer {
+      font-size: 11.5px;
+      color: var(--muted-sage);
+      line-height: 1.7;
+    }
+
+    footer strong {
+      font-weight: 600;
+      color: var(--espresso);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="wordmark" aria-label="sereylana">
+        <span class="wordmark-serey">serey</span><span class="wordmark-space"> </span><span class="wordmark-lana">lana</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="eyebrow">Personal Governance &amp; Executive Leadership</div>
+      <div class="divider"></div>
+      <h1>Clarity Before Execution.</h1>
+      <p class="lead">
+        Modern leadership rewards speed and constant reaction. Sereylana is a private advisory practice creating confidential rooms for founders, principals, and senior decision-makers to examine what holds them up before making the next move.
+      </p>
+
+      <section class="pillars" aria-label="Core Engagements">
+        <div class="pillar">
+          <div class="pillar-tag">01 / 1:1 Advisory</div>
+          <h2>Executive Sprints</h2>
+          <p>Confidential 4-, 6-, and 12-week engagements for decision clarity and steadiness under pressure.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-tag">02 / Roundtables</div>
+          <h2>Curated Cohorts</h2>
+          <p>Intimate evening dialogues capped at eight seats. Strict confidentiality and zero solicitation.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-tag">03 / Offsites</div>
+          <h2>Arabian Retreats</h2>
+          <p>Stripped-back multi-day immersions designed to remove noise and sharpen long-horizon vision.</p>
+        </div>
+      </section>
+
+      <section class="journal-box">
+        <div class="journal-header">
+          <h2 class="journal-title">Notes on Steadiness &amp; Governance</h2>
+          <span class="badge">Portal Opening Q1 2027</span>
+        </div>
+        <p class="journal-desc">
+          Long-form reflections on decision discipline, personal boundaries, and quiet leadership—publishing soon.
+        </p>
+      </section>
+
+      <section class="inquiry">
+        <p>Admissions via private referral and pre-screening conversation.</p>
+        <a class="btn" href="https://instagram.com/sereylana" target="_blank" rel="noopener">Private Inquiry via @sereylana</a>
+      </section>
+    </main>
+
+    <footer>
+      <strong>sereylana</strong> — An executive leadership &amp; personal governance practice.<br />
+      Advisory and facilitation services operated by <strong>Pegasus Advisory</strong> (CR No. 146655-2, Kingdom of Bahrain).
+    </footer>
+  </div>
+</body>
+</html>
